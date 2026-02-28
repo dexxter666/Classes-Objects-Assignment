@@ -6,7 +6,7 @@ class Assignment extends PlanItem{
     }
         @Override
         public String toString() {
-            return "Assignment {title = " + getTitle() + ", course = " + course.getName()
+            return "Assignment { title = " + getTitle() + ", course = " + course.getName()
                     + ", estimated hours = " + getEstimatedHours() + ", days until due = " +
                     getDaysUntilDue() + "}";
 

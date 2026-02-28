@@ -12,10 +12,10 @@ class ExamPreparation extends PlanItem {
 
     @Override
     public String toString() {
-        return "ExamPreparation{title='" + getTitle() +
+        return "ExamPreparation {title='" + getTitle() +
                 "', estHours=" + getEstimatedHours() +
                 ", examIn=" + getDaysUntilDue() +
                 ", completed=" + isCompleted() +
-                "}";
+                " }";
     }
 }

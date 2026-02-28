@@ -3,7 +3,7 @@ public class Main{
     public static void main(String [] args){
         Course c = new Course("Proggramming language", "Ms Azhar", 6);
         System.out.println(c);
-        PlanItem a = new Assignment("Campus life planer", c, 6,2);
+        PlanItem a = new Assignment("Campus life planer", c, 6,4);
         System.out.println(a);
         PlanItem e = new ExamPreparation("Calculus", 8,14);
         PlanItem club = new ClubEvent("Chess", 6,0);

@@ -18,7 +18,7 @@ class Course {
         return credits;
     }
     @Override public String toString(){
-        return "Course {name = " + courseName + ", instructor's name = " +
+        return "Course{name = " + courseName + ", instructor's name = " +
                 instructorName + ", credits = " + credits + "}";
     }
 }

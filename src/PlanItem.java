@@ -29,7 +29,7 @@ public class PlanItem {
     }
     @Override
     public String toString(){
-        return "PlanItem { title = " + title + ", estHours = " + estimatedHours +
-        ", dueIn = " + dayUntilDue + ", completed = " + completed + " }";
+        return "PlanItem{ title = " + title + ", estHours = " + estimatedHours +
+        ", dueIn = " + dayUntilDue + ", completed = " + completed + "}";
     }
 }

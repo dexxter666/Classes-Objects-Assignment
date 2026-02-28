@@ -10,10 +10,10 @@ class ClubEvent extends PlanItem {
 
     @Override
     public String toString() {
-        return "ClubEvent{title='" + getTitle() +
+        return "ClubEvent {title='" + getTitle() +
                 "', hours=" + getEstimatedHours() +
                 ", happensIn=" + getDaysUntilDue() +
                 ", completed=" + isCompleted() +
-                "}";
+                " }";
     }
 }
