@@ -8,7 +8,7 @@ class Assignment extends PlanItem{
         public String toString() {
             return "Assignment {title = " + getTitle() + ", course = " + course.getName()
                     + ", estimated hours = " + getEstimatedHours() + ", days until due = " +
-                    getDayUntilDue() + "}";
+                    getDaysUntilDue() + "}";
 
         }
 
